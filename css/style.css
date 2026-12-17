@@ -1,0 +1,129 @@
+:root {
+  /* Основні фони */
+  --bg:          #0d1117;   /* Головний фон — майже чорний */
+  --bg-card:     #161b22;   /* Картки і панелі */
+  --bg-hover:    #21262d;   /* Ховер стан */
+
+  /* Межі */
+  --border:      #30363d;
+
+  /* Текст */
+  --text:        #e6edf3;   /* Основний текст */
+  --text-muted:  #8b949e;   /* Вторинний текст */
+
+  /* Акценти */
+  --accent:      #58a6ff;   /* Синій (посилання, активні стани) */
+  --accent-dim:  rgba(88, 166, 255, 0.12); /* Прозорий синій */
+  --green:       #3fb950;   /* Успіх, статус онлайн */
+  --purple:      #bc8cff;   /* Фіолетовий для деталей */
+  --orange:      #ffa657;   /* Для тегів JS */
+  --pink:        #ff7b72;   /* Для тегів Performance */
+
+  /* Шрифти */
+  --font-main:   'Inter', system-ui, sans-serif;
+  --font-mono:   'JetBrains Mono', 'Fira Code', monospace;
+
+  /* Відступи */
+  --container:   1200px;
+  --pad-x:       5%;
+
+  /* Анімації */
+  --transition:  all .2s ease;
+  --radius:      10px;
+  --radius-lg:   14px;
+}
+
+body {
+  font-family: var(--font-main);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.container {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 var(--pad-x);
+}
+
+.header{
+    background: rgb(21, 27, 37);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    padding: 15px;
+}
+
+.header-nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-logo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.header-icon{
+    display: flex;
+    align-items: center;
+    justify-content: center;    
+    width: 34px;
+    height: 34px;
+    background: linear-gradient(135deg, var(--accent), var(--purple));
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 900;
+    color: #fff;
+    font-family: 'JetBrains Mono', monospace;
+}
+
+.header-span{
+    color: var(--accent);
+}
+
+.header-list{
+ display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+
+}
+
+.header-link{
+    padding: 8px 20px;
+    border-radius: 8px;
+    color:var(--text-muted) ;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.header-link:hover{
+    color: rgb(255, 255, 255);
+    background-color: var(--bg-hover);
+}
+
+.header-link.active{
+    background-color: var(--bg-hover);
+    color: var(--accent);
+}
+
+.header-link-btn{
+    background: var(--accent-dim);
+    color: var(--accent);
+    border: 1px solid rgba(88, 166, 255, .3);
+    padding: 7px 16px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all .2s;
+}
