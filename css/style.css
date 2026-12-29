@@ -279,6 +279,87 @@ body {
     line-height: 1.9;
 }
 
-.t-span{
-    
+/* ═══ SECTIONS — загальні стилі ═══ */
+.section-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 36px;
 }
+.section-title { font-size: 28px; font-weight: 800; letter-spacing: -.5px; }
+.section-title span { color: var(--accent); }
+.section-link { color: var(--accent); font-size: 14px; font-weight: 600; }
+
+/* ═══ POSTS ═══ */
+.posts { padding: 80px 0; }
+
+.posts-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.post-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: var(--transition);
+  cursor: pointer;
+}
+
+.post-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(88, 166, 255, 0.12);
+}
+
+.post-card__img {
+  height: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 48px;
+}
+
+.post-card__body { 
+    padding: 20px; 
+ }
+
+/* Теги статей */
+.post-tag {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  padding: 3px 10px;
+  border-radius: 4px;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+.post-tag--css   { background: rgba(88, 166, 255, 0.15); color: var(--accent); }
+.post-tag--js    { background: rgba(255, 166, 87, 0.15);  color: var(--orange); }
+.post-tag--perf  { background: rgba(63, 185, 80, 0.15);   color: var(--green); }
+.post-tag--tools { background: rgba(188, 140, 255, 0.15); color: var(--purple); }
+
+.post-card__title { font-size: 16px; font-weight: 700; line-height: 1.4; margin-bottom: 8px; }
+.post-card:hover .post-card__title { color: var(--accent); }
+
+.post-card__excerpt { font-size: 13px; color: var(--text-muted); line-height: 1.6; flex: 1; margin-bottom: 14px; }
+
+.post-card__meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border);
+  padding-top: 12px;
+}
+
+/* Responsive */
+@media (max-width: 900px) { .posts-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 600px) { .posts-grid { grid-template-columns: 1fr; } }
+
+
